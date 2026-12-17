@@ -1,0 +1,24 @@
+# Dépendances et fichiers générés (recréés dans l'image)
+node_modules
+dist
+.angular
+.npm
+coverage
+reports
+
+# Secrets et configuration locale
+.npmrc
+.env*
+
+# Fichiers inutiles au build
+.git
+.gitignore
+.vscode
+.idea
+k8s
+values.tpl.yaml
+README.md
+Dockerfile
+.dockerignore
+docker-compose.yml
+*.log
